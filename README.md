@@ -24,11 +24,13 @@
 
 ---
 
-Olá! Me chamo Igor Tognoli, sou estudante de Desenvolvimento de Software e apaixonado por tecnologia, programação e segurança da informação.
+Olá! Me chamo Igor Tognoli, tenho 17 anos, sou estudante de Desenvolvimento de Software e apaixonado por tecnologia, programação e segurança da informação.
 
-Atualmente, estou aprimorando meus conhecimentos em desenvolvimento de software, explorando tecnologias voltadas ao desenvolvimento backend e construindo projetos que transformam ideias em soluções práticas.
+Atualmente, estou aprimorando meus conhecimentos em desenvolvimento de software, explorando tecnologias voltadas ao desenvolvimento backend e construindo projetos que transformam ideias em soluções práticas. 
 
-Estou sempre em busca de novos desafios, oportunidades de aprendizado e maneiras de evoluir como desenvolvedor.
+Tenho grande interesse pela área de tecnologia e programação, especialmente pelo desenvolvimento de soluções que transformem ideias em projetos reais. Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e evoluir como desenvolvedor.
+
+> 🚀 Meu objetivo é transformar curiosidade em conhecimento e conhecimento em grandes projetos.
 
 ---
 
@@ -116,10 +118,6 @@ Estou sempre em busca de novos desafios, oportunidades de aprendizado e maneiras
 </p>
 
 ---
-
-<p align="center">
-  <i>"Transformando curiosidade em conhecimento e ideias em código."</i>
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=IgorTognoli&label=PROFILE%20VIEWS&color=6D67FA&style=for-the-badge" />
