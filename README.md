@@ -2,13 +2,13 @@
   👨🏻‍💻 Igor Tognoli
 </h1>
 
-<p align="center">
+<h3 align="center">
   <strong>
     <code>Software Developer</code> •
     <code>Backend Development</code> •
     <code>Cybersecurity Enthusiast</code>
   </strong>
-</p>
+</h3>
 
 <p align="center">
   <a href="https://github.com/IgorTognoli">
