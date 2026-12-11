@@ -97,7 +97,7 @@ Estou sempre em busca de novos desafios, oportunidades de aprendizado e maneiras
 
 ---
 
-### 📬 Vamos nos conectar?
+## 📬 Vamos nos conectar?
 
 <p align="center">
   Estou aberto a conexões, oportunidades e novos desafios na área de tecnologia.
